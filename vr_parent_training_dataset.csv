@@ -1,0 +1,501 @@
+scenario,action,tone,proximity,posture_kneel,instruction_type,repetition,punish,acknowledge_positive,label
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Body Orientation,look_away,raised,normal,0,other,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Body Orientation,shout_instruction,raised,normal,0,other,0,0,0,0
+Eye Contact,sit_far,raised,far,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Body Orientation,repeat_many,raised,normal,0,other,1,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Instructions,long_instruction,raised,normal,0,long,0,0,0,0
+Eye Contact,ignore_positive,soft,normal,0,other,0,0,1,0
+Eye Contact,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Eye Contact,raise_voice,raised,normal,0,other,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Eye Contact,repeat_many,raised,normal,0,other,1,0,0,0
+Eye Contact,stand_behind,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Body Orientation,sit_far,raised,far,0,other,0,0,0,0
+Instructions,kneel_soft_tone,soft,close,1,other,0,0,0,0
+ABC,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Instructions,positive_reinforce,soft,normal,0,other,0,0,1,0
+Body Orientation,shout_name,raised,normal,0,other,0,0,0,0
+Body Orientation,repeat_many,raised,normal,0,other,1,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+ABC,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+Body Orientation,raise_voice,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Body Orientation,positive_reinforce,soft,normal,0,other,0,0,1,0
+Instructions,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+ABC,sit_far,raised,far,0,other,0,0,0,0
+Body Orientation,kneel_soft_tone,soft,close,1,other,0,0,0,0
+Eye Contact,face_sideways,raised,normal,0,other,0,0,0,0
+Body Orientation,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+ABC,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Instructions,look_away,raised,normal,0,other,0,0,0,0
+Eye Contact,ignore_positive,soft,normal,0,other,0,0,1,0
+Instructions,repeat_many,raised,normal,0,other,1,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+ABC,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Eye Contact,repeat_many,raised,normal,0,other,1,0,0,0
+ABC,stand_behind,raised,normal,0,other,0,0,0,0
+Instructions,positive_reinforce,soft,normal,0,other,0,0,1,0
+ABC,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+ABC,kneel_soft_tone,soft,close,1,other,0,0,0,0
+Emotional Regulation,positive_reinforce,soft,normal,0,other,0,0,1,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Body Orientation,sit_far,raised,far,0,other,0,0,0,0
+Instructions,show_frustration,raised,normal,0,other,0,0,0,0
+Emotional Regulation,move_too_close,raised,close,0,other,0,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Instructions,match_level,raised,close,1,other,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Body Orientation,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Instructions,move_too_close,raised,close,0,other,0,0,0,0
+Eye Contact,stand_behind,raised,normal,0,other,0,0,0,0
+Eye Contact,show_frustration,raised,normal,0,other,0,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+ABC,raise_voice,raised,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Eye Contact,ignore_positive,soft,normal,0,other,0,0,1,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Eye Contact,shout_instruction,raised,normal,0,other,0,0,0,0
+Body Orientation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Body Orientation,shout_name,raised,normal,0,other,0,0,0,0
+Body Orientation,raise_voice,raised,normal,0,other,0,0,0,0
+Instructions,move_too_close,raised,close,0,other,0,0,0,0
+Instructions,positive_reinforce,soft,normal,0,other,0,0,1,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Body Orientation,ignore_positive,soft,normal,0,other,0,0,1,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+ABC,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Body Orientation,ignore_positive,soft,normal,0,other,0,0,1,0
+Body Orientation,shout_name,raised,normal,0,other,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Instructions,kneel_soft_tone,soft,close,1,other,0,0,0,0
+Eye Contact,stand_behind,raised,normal,0,other,0,0,0,0
+Eye Contact,positive_reinforce,soft,normal,0,other,0,0,1,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Eye Contact,raise_voice,raised,normal,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+ABC,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Eye Contact,ignore_positive,soft,normal,0,other,0,0,1,0
+Instructions,stand_too_close,raised,close,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Body Orientation,shout_instruction,raised,normal,0,other,0,0,0,0
+ABC,shout_name,raised,normal,0,other,0,0,0,0
+Eye Contact,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+ABC,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+ABC,raise_voice,raised,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Eye Contact,long_instruction,raised,normal,0,long,0,0,0,0
+Body Orientation,show_frustration,raised,normal,0,other,0,0,0,0
+ABC,raise_voice,raised,normal,0,other,0,0,0,0
+ABC,sit_far,raised,far,0,other,0,0,0,0
+Body Orientation,face_sideways,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Emotional Regulation,sit_far,raised,far,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Emotional Regulation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Instructions,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Emotional Regulation,positive_reinforce,soft,normal,0,other,0,0,1,0
+Instructions,stand_too_close,raised,close,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Instructions,repeat_many,raised,normal,0,other,1,0,0,0
+Emotional Regulation,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Eye Contact,long_instruction,raised,normal,0,long,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Eye Contact,ignore_positive,soft,normal,0,other,0,0,1,0
+Body Orientation,kneel_soft_tone,soft,close,1,other,0,0,0,0
+Instructions,stand_too_close,raised,close,0,other,0,0,0,0
+Instructions,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Instructions,shout_instruction,raised,normal,0,other,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Emotional Regulation,face_sideways,raised,normal,0,other,0,0,0,0
+ABC,show_frustration,raised,normal,0,other,0,0,0,0
+ABC,shout_instruction,raised,normal,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Emotional Regulation,match_level,raised,close,1,other,0,0,0,0
+ABC,face_sideways,raised,normal,0,other,0,0,0,0
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Eye Contact,shout_instruction,raised,normal,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Emotional Regulation,kneel_soft_tone,soft,close,1,other,0,0,0,0
+Emotional Regulation,ignore_positive,soft,normal,0,other,0,0,1,0
+Body Orientation,raise_voice,raised,normal,0,other,0,0,0,0
+Emotional Regulation,stand_behind,raised,normal,0,other,0,0,0,0
+Eye Contact,stand_behind,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Eye Contact,stand_behind,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+ABC,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+Emotional Regulation,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Emotional Regulation,positive_reinforce,soft,normal,0,other,0,0,1,0
+Emotional Regulation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Instructions,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Emotional Regulation,long_instruction,raised,normal,0,long,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Body Orientation,stand_behind,raised,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Instructions,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Emotional Regulation,ignore_positive,soft,normal,0,other,0,0,1,0
+Eye Contact,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Instructions,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+ABC,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+ABC,move_too_close,raised,close,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Eye Contact,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Body Orientation,stand_behind,raised,normal,0,other,0,0,0,0
+ABC,show_frustration,raised,normal,0,other,0,0,0,0
+ABC,look_away,raised,normal,0,other,0,0,0,0
+Eye Contact,face_sideways,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Instructions,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Instructions,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Eye Contact,shout_name,raised,normal,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Eye Contact,shout_instruction,raised,normal,0,other,0,0,0,0
+Body Orientation,stand_behind,raised,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Instructions,face_sideways,raised,normal,0,other,0,0,0,0
+ABC,stand_too_close,raised,close,0,other,0,0,0,0
+Body Orientation,stand_too_close,raised,close,0,other,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+ABC,show_frustration,raised,normal,0,other,0,0,0,0
+Emotional Regulation,match_level,raised,close,1,other,0,0,0,0
+Eye Contact,shout_instruction,raised,normal,0,other,0,0,0,0
+Eye Contact,repeat_many,raised,normal,0,other,1,0,0,0
+ABC,ignore_positive,soft,normal,0,other,0,0,1,0
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Eye Contact,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Eye Contact,raise_voice,raised,normal,0,other,0,0,0,0
+Emotional Regulation,raise_voice,raised,normal,0,other,0,0,0,0
+Body Orientation,shout_instruction,raised,normal,0,other,0,0,0,0
+ABC,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Emotional Regulation,ignore_positive,soft,normal,0,other,0,0,1,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Body Orientation,ignore_positive,soft,normal,0,other,0,0,1,0
+ABC,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+Eye Contact,show_frustration,raised,normal,0,other,0,0,0,0
+Body Orientation,show_frustration,raised,normal,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Emotional Regulation,sit_far,raised,far,0,other,0,0,0,0
+Emotional Regulation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Emotional Regulation,kneel_soft_tone,soft,close,1,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Instructions,show_frustration,raised,normal,0,other,0,0,0,0
+Emotional Regulation,repeat_many,raised,normal,0,other,1,0,0,0
+Emotional Regulation,positive_reinforce,soft,normal,0,other,0,0,1,0
+Instructions,move_too_close,raised,close,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Eye Contact,show_frustration,raised,normal,0,other,0,0,0,0
+Eye Contact,sit_far,raised,far,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Instructions,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Instructions,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Eye Contact,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Eye Contact,stand_behind,raised,normal,0,other,0,0,0,0
+ABC,sit_far,raised,far,0,other,0,0,0,0
+ABC,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Instructions,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Instructions,shout_name,raised,normal,0,other,0,0,0,0
+ABC,stand_too_close,raised,close,0,other,0,0,0,0
+Body Orientation,shout_instruction,raised,normal,0,other,0,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Emotional Regulation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Instructions,move_too_close,raised,close,0,other,0,0,0,0
+Eye Contact,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+ABC,match_level,raised,close,1,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Body Orientation,stand_behind,raised,normal,0,other,0,0,0,0
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+ABC,ignore_positive,soft,normal,0,other,0,0,1,0
+Instructions,move_too_close,raised,close,0,other,0,0,0,0
+Instructions,long_instruction,raised,normal,0,long,0,0,0,0
+ABC,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Eye Contact,move_too_close,raised,close,0,other,0,0,0,0
+Instructions,look_away,raised,normal,0,other,0,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Instructions,face_sideways,raised,normal,0,other,0,0,0,0
+Emotional Regulation,move_too_close,raised,close,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Emotional Regulation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Instructions,repeat_many,raised,normal,0,other,1,0,0,0
+Eye Contact,show_frustration,raised,normal,0,other,0,0,0,0
+Emotional Regulation,shout_instruction,raised,normal,0,other,0,0,0,0
+Emotional Regulation,positive_reinforce,soft,normal,0,other,0,0,1,0
+Eye Contact,show_frustration,raised,normal,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+ABC,look_away,raised,normal,0,other,0,0,0,0
+ABC,shout_name,raised,normal,0,other,0,0,0,0
+Body Orientation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Emotional Regulation,match_level,raised,close,1,other,0,0,0,0
+Instructions,shout_instruction,raised,normal,0,other,0,0,0,0
+Emotional Regulation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,sit_far,raised,far,0,other,0,0,0,0
+Eye Contact,stand_behind,raised,normal,0,other,0,0,0,0
+Body Orientation,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+ABC,raise_voice,raised,normal,0,other,0,0,0,0
+Emotional Regulation,sit_far,raised,far,0,other,0,0,0,0
+Emotional Regulation,show_frustration,raised,normal,0,other,0,0,0,0
+Body Orientation,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Body Orientation,shout_instruction,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+ABC,move_too_close,raised,close,0,other,0,0,0,0
+Body Orientation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Emotional Regulation,match_level,raised,close,1,other,0,0,0,0
+Body Orientation,long_instruction,raised,normal,0,long,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Emotional Regulation,stand_behind,raised,normal,0,other,0,0,0,0
+Emotional Regulation,stand_behind,raised,normal,0,other,0,0,0,0
+ABC,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+Eye Contact,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Eye Contact,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Eye Contact,move_too_close,raised,close,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Instructions,raise_voice,raised,normal,0,other,0,0,0,0
+Eye Contact,ignore_positive,soft,normal,0,other,0,0,1,0
+Emotional Regulation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Body Orientation,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+Body Orientation,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Eye Contact,stand_behind,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Instructions,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,face_sideways,raised,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,move_too_close,raised,close,0,other,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Instructions,look_away,raised,normal,0,other,0,0,0,0
+Emotional Regulation,positive_reinforce,soft,normal,0,other,0,0,1,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Instructions,shout_instruction,raised,normal,0,other,0,0,0,0
+Body Orientation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Eye Contact,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+ABC,shout_instruction,raised,normal,0,other,0,0,0,0
+Body Orientation,show_frustration,raised,normal,0,other,0,0,0,0
+Body Orientation,shout_instruction,raised,normal,0,other,0,0,0,0
+Body Orientation,shout_name,raised,normal,0,other,0,0,0,0
+Instructions,shout_name,raised,normal,0,other,0,0,0,0
+ABC,stand_behind,raised,normal,0,other,0,0,0,0
+Eye Contact,show_frustration,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+ABC,repeat_many,raised,normal,0,other,1,0,0,0
+ABC,long_instruction,raised,normal,0,long,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Instructions,repeat_many,raised,normal,0,other,1,0,0,0
+Eye Contact,stand_too_close,raised,close,0,other,0,0,0,0
+Body Orientation,long_instruction,raised,normal,0,long,0,0,0,0
+Emotional Regulation,positive_reinforce,soft,normal,0,other,0,0,1,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Emotional Regulation,long_instruction,raised,normal,0,long,0,0,0,0
+ABC,repeat_many,raised,normal,0,other,1,0,0,0
+Eye Contact,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Eye Contact,ignore_positive,soft,normal,0,other,0,0,1,0
+Instructions,sit_far,raised,far,0,other,0,0,0,0
+Eye Contact,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Instructions,stand_too_close,raised,close,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Instructions,stand_too_close,raised,close,0,other,0,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Emotional Regulation,positive_reinforce,soft,normal,0,other,0,0,1,0
+Emotional Regulation,stand_behind,raised,normal,0,other,0,0,0,0
+Emotional Regulation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+ABC,long_instruction,raised,normal,0,long,0,0,0,0
+Eye Contact,long_instruction,raised,normal,0,long,0,0,0,0
+Emotional Regulation,sit_far,raised,far,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+ABC,repeat_many,raised,normal,0,other,1,0,0,0
+Eye Contact,long_instruction,raised,normal,0,long,0,0,0,0
+Eye Contact,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Eye Contact,look_away,raised,normal,0,other,0,0,0,0
+Eye Contact,shout_instruction,raised,normal,0,other,0,0,0,0
+Body Orientation,sit_far,raised,far,0,other,0,0,0,0
+Eye Contact,ignore_positive,soft,normal,0,other,0,0,1,0
+Body Orientation,long_instruction,raised,normal,0,long,0,0,0,0
+Instructions,look_away,raised,normal,0,other,0,0,0,0
+Instructions,stand_behind,raised,normal,0,other,0,0,0,0
+Body Orientation,face_sideways,raised,normal,0,other,0,0,0,0
+Eye Contact,look_away,raised,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Emotional Regulation,repeat_many,raised,normal,0,other,1,0,0,0
+ABC,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Eye Contact,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Emotional Regulation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Instructions,kneel_soft_tone,soft,close,1,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Emotional Regulation,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Instructions,calm_tone_meltdown,soft,normal,0,other,0,0,0,0
+Eye Contact,stand_behind,raised,normal,0,other,0,0,0,0
+ABC,match_level,raised,close,1,other,0,0,0,0
+Emotional Regulation,sit_far,raised,far,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Emotional Regulation,stand_too_close,raised,close,0,other,0,0,0,0
+Instructions,long_instruction,raised,normal,0,long,0,0,0,0
+Instructions,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Eye Contact,raise_voice,raised,normal,0,other,0,0,0,0
+Body Orientation,ignore_positive,soft,normal,0,other,0,0,1,0
+ABC,stand_too_close,raised,close,0,other,0,0,0,0
+Emotional Regulation,raise_voice,raised,normal,0,other,0,0,0,0
+Eye Contact,repeat_many,raised,normal,0,other,1,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Body Orientation,long_instruction,raised,normal,0,long,0,0,0,0
+Eye Contact,ignore_positive,soft,normal,0,other,0,0,1,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+ABC,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Eye Contact,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Instructions,face_sideways,raised,normal,0,other,0,0,0,0
+Body Orientation,raise_voice,raised,normal,0,other,0,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Eye Contact,long_instruction,raised,normal,0,long,0,0,0,0
+Emotional Regulation,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+Body Orientation,repeat_many,raised,normal,0,other,1,0,0,0
+ABC,shout_name,raised,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Emotional Regulation,raise_voice,raised,normal,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Instructions,shout_instruction,raised,normal,0,other,0,0,0,0
+ABC,shout_instruction,raised,normal,0,other,0,0,0,0
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Eye Contact,kneel_soft_tone,soft,close,1,other,0,0,0,1
+Body Orientation,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+ABC,unclear_antecedent,raised,normal,0,other,0,0,0,0
+ABC,repeat_many,raised,normal,0,other,1,0,0,0
+Eye Contact,shout_name,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Instructions,ignore_positive,soft,normal,0,other,0,0,1,0
+Emotional Regulation,raise_voice,raised,normal,0,other,0,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Body Orientation,raise_voice,raised,normal,0,other,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Eye Contact,stand_behind,raised,normal,0,other,0,0,0,0
+ABC,repeat_many,raised,normal,0,other,1,0,0,0
+Instructions,stand_behind,raised,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Emotional Regulation,ignore_positive,soft,normal,0,other,0,0,1,0
+Emotional Regulation,ignore_positive,soft,normal,0,other,0,0,1,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Body Orientation,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Emotional Regulation,long_instruction,raised,normal,0,long,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Instructions,shout_name,raised,normal,0,other,0,0,0,0
+Eye Contact,repeat_many,raised,normal,0,other,1,0,0,0
+Eye Contact,stand_too_close,raised,close,0,other,0,0,0,0
+ABC,show_frustration,raised,normal,0,other,0,0,0,0
+Emotional Regulation,shout_name,raised,normal,0,other,0,0,0,0
+Emotional Regulation,ignore_positive,soft,normal,0,other,0,0,1,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Eye Contact,sit_far,raised,far,0,other,0,0,0,0
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Emotional Regulation,face_sideways,raised,normal,0,other,0,0,0,0
+Instructions,shout_instruction,raised,normal,0,other,0,0,0,0
+Emotional Regulation,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+ABC,positive_reinforce,soft,normal,0,other,0,0,1,1
+Eye Contact,match_level,raised,close,1,other,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Body Orientation,kneel_soft_tone,soft,close,1,other,0,0,0,0
+Instructions,repeat_many,raised,normal,0,other,1,0,0,0
+Body Orientation,punish_instead_redirect,raised,normal,0,other,0,1,0,0
+Eye Contact,move_too_close,raised,close,0,other,0,0,0,0
+ABC,repeat_many,raised,normal,0,other,1,0,0,0
+Instructions,one_step_instruction,soft,normal,0,one_step,0,0,0,1
+Instructions,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+Body Orientation,match_level,raised,close,1,other,0,0,0,1
+ABC,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Eye Contact,face_sideways,raised,normal,0,other,0,0,0,0
+ABC,face_sideways,raised,normal,0,other,0,0,0,0
+Body Orientation,face_sideways,raised,normal,0,other,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Body Orientation,one_step_instruction,soft,normal,0,one_step,0,0,0,0
+Emotional Regulation,calm_tone_meltdown,soft,normal,0,other,0,0,0,1
+Instructions,unclear_antecedent,raised,normal,0,other,0,0,0,0
+Body Orientation,ignore_positive,soft,normal,0,other,0,0,1,0
+Emotional Regulation,shout_instruction,raised,normal,0,other,0,0,0,0
